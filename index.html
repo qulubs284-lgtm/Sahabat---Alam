@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAHABAT ALAM | IPA</title>
+
+<style>
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+body {
+ font-family:Arial,sans-serif;
+ background:#f7faf3;
+ color:#34483b;
+ line-height:1.7;
+}
+header {
+ background:#426b50;
+ color:white;
+ padding:18px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:12px;
+}
+.logo {font-size:22px;font-weight:bold;}
+nav {display:flex;gap:13px;flex-wrap:wrap;}
+nav a {color:white;text-decoration:none;font-size:13px;}
+nav a:hover {color:#d6f4bd;}
+section {padding:65px 8%;scroll-margin-top:15px;}
+.hero {
+ background:linear-gradient(120deg,#426b50,#8caf78);
+ color:white;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:30px;
+ min-height:440px;
+}
+.hero div {max-width:550px;}
+.hero h1 {font-size:clamp(32px,5vw,48px);line-height:1.2;margin-bottom:18px;}
+.hero p {margin-bottom:24px;}
+.hero img {width:min(100%,350px);border-radius:20px;}
+.btn {
+ display:inline-block;
+ background:#f5d58c;
+ color:#34483b;
+ padding:12px 23px;
+ border-radius:25px;
+ text-decoration:none;
+ font-weight:bold;
+ border:0;
+ cursor:pointer;
+}
+h2 {color:#426b50;margin-bottom:18px;font-size:29px;}
+.subtitle {color:#718071;margin-bottom:25px;}
+.light {background:#eaf2e5;}
+.grid {
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card {
+ background:white;
+ padding:22px;
+ border-radius:16px;
+ box-shadow:0 4px 15px #29472b15;
+}
+.card h3 {color:#638e59;margin-bottom:10px;}
+.card img {width:100%;border-radius:12px;margin-bottom:10px;}
+.icon {font-size:35px;margin-bottom:8px;}
+ul {padding-left:22px;}
+.video {width:100%;aspect-ratio:16/9;border:0;border-radius:15px;}
+input,select {
+ width:100%;padding:12px;margin:8px 0 15px;
+ border:1px solid #bdcdb9;border-radius:8px;
+}
+.question {background:white;padding:18px;margin:18px 0;border-radius:12px;}
+.question label {display:block;margin-top:8px;cursor:pointer;}
+footer {background:#426b50;color:white;text-align:center;padding:25px;}
+@media(max-width:600px) {
+ header {justify-content:center;}
+ nav {justify-content:center;}
+ section {padding:45px 6%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">🌱 SAHABAT ALAM</div>
+ <nav>
+  <a href="#beranda">Beranda</a>
+  <a href="#belajar">Belajar</a>
+  <a href="#materi">Materi</a>
+  <a href="#video">Video</a>
+  <a href="#aktivitas">Aktivitas</a>
+  <a href="#absensi">Absensi</a>
+  <a href="#evaluasi">Evaluasi</a>
+  <a href="#referensi">Referensi</a>
+  <a href="#profil">Profil</a>
+ </nav>
+</header>
+
+<!-- BERANDA -->
+<section class="hero" id="beranda">
+ <div>
+  <h1>Sayangi Tumbuhan dan Hewan di Sekitar Kita! 🌿</h1>
+  <p>
+   Selamat datang di SAHABAT ALAM!
+   Mari belajar mengenal kebutuhan tumbuhan dan hewan,
+   serta bagaimana cara merawat dan memeliharanya
+   dengan baik, aman, dan bertanggung jawab.
+  </p>
+  <a class="btn" href="#belajar">Mulai Belajar →</a>
+ </div>
+ <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=700"
+ alt="Tanaman hijau">
+</section>
+
+<!-- BELAJAR -->
+<section id="belajar">
+ <h2>📖 Tujuan Pembelajaran</h2>
+ <div class="card">
+  <h3>Capaian Pembelajaran</h3>
+  <p>
+   Pada awal fase D, peserta didik menerapkan cara
+   merawat dan memelihara tumbuhan dan hewan.
+  </p>
+  <br>
+  <h3>Tujuan Pembelajaran</h3>
+  <ol>
+   <li>Peserta didik mampu menjelaskan kebutuhan dasar dan cara merawat hewan serta tumbuhan (pakan atau nutrisi, air, cahaya, tempat hidup, kebersihan) dengan benar.</li>
+   <li>Peserta didik mampu mempraktikkan perawatan hewan dan tumbuhan sesuai langkah yang tepat, aman, dan bertanggung jawab.</li>
+  </ol>
+ </div>
+ <br>
+ <h2>Petunjuk Belajar</h2>
+ <div class="grid">
+  <div class="card"><div class="icon">📚</div><h3>01. Pelajari Materi</h3><p>Baca materi tentang kebutuhan tumbuhan dan hewan.</p></div>
+  <div class="card"><div class="icon">🎥</div><h3>02. Tonton Video</h3><p>Amati contoh cara merawat makhluk hidup.</p></div>
+  <div class="card"><div class="icon">🪴</div><h3>03. Praktik</h3><p>Lakukan kegiatan perawatan secara langsung.</p></div>
+  <div class="card"><div class="icon">✏️</div><h3>04. Evaluasi</h3><p>Kerjakan kuis untuk mengukur pemahamanmu.</p></div>
+ </div>
+</section>
+
+<!-- MATERI -->
+<section class="light" id="materi">
+ <h2>🌻 Materi Pembelajaran</h2>
+ <p class="subtitle">Kenali kebutuhan dasar tumbuhan dan hewan.</p>
+
+ <div class="grid">
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=500" alt="Tanaman">
+   <h3>1. Mengenal Tumbuhan</h3>
+   <p>Tumbuhan merupakan makhluk hidup yang membutuhkan air, cahaya matahari, udara, unsur hara, dan tempat tumbuh untuk melangsungkan kehidupannya.</p>
+  </div>
+  <div class="card">
+   <h3>2. Cara Merawat Tumbuhan</h3>
+   <ul>
+    <li>Menyiram sesuai kebutuhan tanaman.</li>
+    <li>Memberikan cahaya matahari yang cukup.</li>
+    <li>Memberikan pupuk sesuai jenis tanaman.</li>
+    <li>Membersihkan gulma dan daun kering.</li>
+    <li>Memastikan media tanam sesuai.</li>
+   </ul>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500" alt="Anjing">
+   <h3>3. Mengenal Hewan</h3>
+   <p>Hewan membutuhkan makanan, air, udara, tempat tinggal yang sesuai, kebersihan, serta perhatian agar dapat hidup sehat.</p>
+  </div>
+  <div class="card">
+   <h3>4. Cara Merawat Hewan</h3>
+   <ul>
+    <li>Memberikan pakan sesuai jenisnya.</li>
+    <li>Menyediakan air bersih.</li>
+    <li>Membersihkan tempat tinggal.</li>
+    <li>Menjaga kesehatan hewan.</li>
+    <li>Memberikan ruang gerak yang cukup.</li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3>5. Tanggung Jawab terhadap Makhluk Hidup</h3>
+   <p>Merawat makhluk hidup membutuhkan kepedulian, konsistensi, kebersihan, dan perlakuan yang tidak menyakiti.</p>
+  </div>
+  <div class="card">
+   <h3>6. Manfaat Memelihara Makhluk Hidup</h3>
+   <p>Menumbuhkan rasa tanggung jawab, kepedulian terhadap lingkungan, serta menjaga kelestarian tumbuhan dan hewan.</p>
+  </div>
+ </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+ <h2>🎬 Video Pembelajaran</h2>
+ <p class="subtitle">Tonton video berikut untuk memahami cara merawat tumbuhan dan hewan.</p>
+ <div class="card">
+  <p>Video 1. Cara Merawat Tumbuhan</p>
+  <iframe class="video"
+   src="https://www.youtube.com/embed/VIDEO_ID_1"
+   allowfullscreen></iframe>
+  <br><br>
+  <p>Video 2. Cara Merawat Hewan</p>
+  <iframe class="video"
+   src="https://www.youtube.com/embed/VIDEO_ID_2"
+   allowfullscreen></iframe>
+ </div>
+</section>
+
+<!-- AKTIVITAS -->
+<section class="light" id="aktivitas">
+ <h2>🪴 Aktivitas Pembelajaran</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>Aktivitas 1: Merawat Tumbuhan</h3>
+   <p>Amati tanaman di sekitar rumah atau sekolah. Periksa kondisi daun, tanah, dan kebutuhan airnya. Lakukan perawatan sesuai kebutuhan.</p>
+  </div>
+  <div class="card">
+   <h3>Aktivitas 2: Merawat Hewan</h3>
+   <p>Amati hewan peliharaan atau hewan yang dirawat di lingkungan sekitar. Identifikasi kebutuhan pakan, air, tempat hidup, dan kebersihannya.</p>
+  </div>
+  <div class="card">
+   <h3>Aktivitas 3: Refleksi</h3>
+   <p>Tuliskan pengalamanmu setelah melakukan kegiatan perawatan tumbuhan atau hewan. Jelaskan manfaat dan tanggung jawab yang kamu pelajari.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ABSENSI -->
+<section id="absensi">
+ <h2>📝 Absensi Peserta Didik</h2>
+ <div class="card">
+  <p>Silakan isi identitas sebelum mengikuti pembelajaran.</p>
+  <form id="formAbsensi">
+   <label>Nama lengkap</label>
+   <input type="text" id="nama" required placeholder="Masukkan nama">
+   <label>Kelas</label>
+   <input type="text" id="kelas" required placeholder="Masukkan kelas">
+   <label>Kehadiran</label>
+   <select id="hadir">
+    <option>Hadir</option>
+    <option>Izin</option>
+   </select>
+   <button class="btn" type="submit">Kirim Absensi</button>
+  </form>
+  <p id="pesanAbsensi"></p>
+ </div>
+</section>
+
+<!-- EVALUASI -->
+<section class="light" id="evaluasi">
+ <h2>✏️ Evaluasi Pembelajaran</h2>
+ <p>Jawablah pertanyaan berikut dengan benar!</p>
+ <form id="quiz">
+
+  <div class="question">
+   <p>1. Apa yang dibutuhkan tumbuhan untuk melakukan fotosintesis?</p>
+   <label><input type="radio" name="q1" value="a"> Air, cahaya matahari, dan karbon dioksida</label>
+   <label><input type="radio" name="q1" value="b"> Makanan hewan dan tanah saja</label>
+   <label><input type="radio" name="q1" value="c"> Cahaya lampu saja</label>
+  </div>
+
+  <div class="question">
+   <p>2. Mengapa hewan membutuhkan air bersih?</p>
+   <label><input type="radio" name="q2" value="a"> Untuk bermain</label>
+   <label><input type="radio" name="q2" value="b"> Untuk menjaga fungsi tubuh</label>
+   <label><input type="radio" name="q2" value="c"> Untuk mengganti makanan</label>
+  </div>
+
+  <div class="question">
+   <p>3. Bagaimana cara merawat tanaman yang tepat?</p>
+   <label><input type="radio" name="q3" value="a"> Menyiram sebanyak-banyaknya</label>
+   <label><input type="radio" name="q3" value="b"> Membiarkan tanah selalu kering</label>
+   <label><input type="radio" name="q3" value="c"> Menyiram sesuai kebutuhan tanaman</label>
+  </div>
+
+  <div class="question">
+   <p>4. Apa yang harus dilakukan agar kandang hewan tetap sehat?</p>
+   <label><input type="radio" name="q4" value="a"> Membersihkannya secara teratur</label>
+   <label><input type="radio" name="q4" value="b"> Membiarkan kotoran menumpuk</label>
+   <label><input type="radio" name="q4" value="c"> Menutup semua ventilasi</label>
+  </div>
+
+  <div class="question">
+   <p>5. Sikap yang tepat dalam memelihara hewan adalah ...</p>
+   <label><input type="radio" name="q5" value="a"> Mengabaikan kebutuhan hewan</label>
+   <label><input type="radio" name="q5" value="b"> Memberikan makanan sesuai kebutuhannya</label>
+   <label><input type="radio" name="q5" value="c"> Membiarkannya tanpa pengawasan</label>
+  </div>
+
+  <button class="btn" type="submit">Periksa Jawaban</button>
+  <p class="result" id="hasil"></p>
+ </form>
+</section>
+
+<!-- REFERENSI -->
+<section id="referensi">
+ <h2>📚 Daftar Pustaka</h2>
+ <div class="card">
+  <ul>
+   <li>Buku Ilmu Pengetahuan Alam SMP/MTs, Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi.</li>
+   <li>Kementerian Pendidikan. Capaian Pembelajaran IPA Fase D.</li>
+   <li>Materi edukasi tentang perawatan tumbuhan dan hewan dari sumber pembelajaran tepercaya.</li>
+  </ul>
+ </div>
+</section>
+
+<!-- PROFIL -->
+<section class="light" id="profil">
+ <h2>👩‍🎓 Profil Pengembang</h2>
+ <div class="card">
+  <h3>SAHABAT ALAM</h3>
+  <p>Website pembelajaran IPA yang dikembangkan sebagai media pembelajaran interaktif untuk membantu peserta didik memahami cara merawat dan memelihara tumbuhan dan hewan.</p>
+  <br>
+  <p><b>Nama:</b> Isi nama pengembang</p>
+  <p><b>Program Studi:</b> Pendidikan IPA</p>
+  <p><b>Universitas:</b> Isi nama universitas</p>
+ </div>
+</section>
+
+<footer>
+ <p>🌱 SAHABAT ALAM</p>
+ <p>Belajar Peduli, Merawat, dan Menjaga Kehidupan.</p>
+ <p>© 2026 Media Pembelajaran IPA</p>
+</footer>
+
+<script>
+document.getElementById("formAbsensi")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+ let nama=document.getElementById("nama").value;
+ let kelas=document.getElementById("kelas").value;
+ let hadir=document.getElementById("hadir").value;
+ document.getElementById("pesanAbsensi").innerText=
+ "Terima kasih "+nama+" dari kelas "+kelas+
+ ". Status: "+hadir+".";
+});
+
+document.getElementById("quiz")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+
+ let kunci={
+  q1:"a",q2:"b",q3:"c",q4:"a",q5:"b"
+ };
+
+ let benar=0;
+ let total=Object.keys(kunci).length;
+
+ for(let soal in kunci){
+  let jawaban=document.querySelector(
+   'input[name="'+soal+'"]:checked'
+  );
+  if(jawaban && jawaban.value===kunci[soal]){
+   benar++;
+  }
+ }
+
+ let nilai=(benar/total)*100;
+ document.getElementById("hasil").innerText=
+ "Jawaban benar: "+benar+"/"+total+
+ " | Nilai: "+nilai+
+ " | "+(nilai>=70?"Bagus, pertahankan!":"Ayo belajar kembali!");
+});
+</script>
+
+</body>
+</html>
+
